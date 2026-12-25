@@ -1,4 +1,4 @@
-# Bilingual Vocabulary Review & Spaced Repetition Tracker — Trial | 雙語生字複習追蹤模板包（試用版）
+# Bilingual Vocabulary Review & Spaced Repetition Tracker — Excel & Google Sheets Template | 雙語生字複習追蹤表範本（試用版）
 
 免費刪減試用版 / Free trimmed trial edition (Traditional Chinese + English)
 
